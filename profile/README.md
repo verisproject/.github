@@ -73,6 +73,14 @@ VoteAgain (USENIX Security 2020) is a revoting-based system presented as scalabl
 
 </details>
 
+## Processing Capacity
+
+In a cloud test on 1 December 2026, VERIS processed about **5,900 votes per second** steadily for 12 minutes. This is about 2.9 times the estimated load in the busiest hour of Turkey's 2023 general election.
+
+<img src="https://raw.githubusercontent.com/verisproject/.github/main/profile/capacity.svg" alt="Votes processed per second over a 12-minute test: steady at about 5,900, against an estimated 2,060 in the busiest hour of the 2023 general election." width="640">
+
+<sub>Votes processed per second, in 20-second intervals. Results of the full-scale simulation will be published separately.</sub>
+
 ## Frequently Asked Questions
 
 <details><summary>Is there a technical specification or paper?</summary>
