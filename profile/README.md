@@ -89,9 +89,21 @@ The technical specification of the protocol will be published after 4 January 20
 
 </details>
 
+<details><summary>Have the security properties been formally verified?</summary>
+
+Yes. The core security properties of VERIS have been proved with the ProVerif verifier:
+
+- **Against manipulation:** no votes can be added for voters who did not come, and a cast vote cannot be changed.
+- **For the voter:** voters can verify that their vote was counted correctly.
+- **For privacy:** a vote cannot be linked to the voter who cast it, and a coerced voter cannot be made to prove how they voted.
+
+The models will be published with the technical specification.
+
+</details>
+
 <details><summary>Has there been an independent security audit?</summary>
 
-Not yet. Once the technical specification is published, the protocol will be opened to academic and independent review.
+Not yet. The protocol's security properties have been formally verified (see above); once the technical specification is published, the protocol will be opened to academic and independent review.
 
 </details>
 
