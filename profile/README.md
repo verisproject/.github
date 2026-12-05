@@ -39,13 +39,14 @@ Much of the work on electronic voting aims either to let voters vote from home o
 | Prêt à Voter (vVote) | 🟡 the device's honesty is checked by random audits; voters never see their own vote | ✅ | ❌ against ballot stuffing, relies only on procedures and poll workers | ❌ largest use: 1,121 votes in the 2014 Victorian election | ✅ |
 | Scantegrity II | 🟡 the device's honesty is checked by random audits; voters never see their own vote | ✅ | ❌ against ballot stuffing, relies only on procedures and poll workers | ❌ used only in municipal elections | ✅ |
 | STAR-Vote | 🟡 the device's honesty is checked by random audits; voters never see their own vote | ✅ | ❌ against ballot stuffing, relies only on procedures and poll workers | ❌ designed but never used in a real election | ✅ |
+| Electryo | ✅ | 🟡 uses Selene's method; only mitigates coercion | ✅ | ❌ no implementation or measurement | ✅ |
 | Estonia i-Voting | 🟡 verification limited to 15 minutes after voting, on a separate device | ❌ relies only on revoting against coercion | 🟡 only authorised auditors can verify ballot eligibility | ✅ | 🟡 tally data is not public, only authorised auditors receive it |
-| VoteAgain 🔴 *broken* | ✅ | ❌ relies on revoting against coercion | ❌ requires trust in the voting authorities | 🟡 designed to scale; not used in a real election | ✅ |
-| Swiss Post | ✅ | ❌ has no mechanism to protect votes cast at home from coercion | 🟡 only authorised auditors can verify ballot eligibility | 🟡 the law caps electronic voting at 30% of a canton's and 10% of the national electorate | 🟡 audit data is not public, only authorised auditors receive it |
-| Helios | ✅ | ❌ voters can produce a receipt that proves their vote | ❌ the server can add forged ballots undetected | ❌ depends on one central server; its designers do not recommend it for public elections | ✅ |
-| Belenios | ✅ | ❌ voters can produce a receipt that proves their vote | ✅ | 🟡 credentials are distributed to voters by email; not used in national elections | ✅ |
-| Civitas (JCJ) | ✅ | ✅ | ✅ | ❌ every vote is compared with every other; cost grows quadratically with voters | ✅ |
-| Hyperion | ✅ | 🟡 needs a private notification channel to each voter; protects only against a limited coercer | ✅ | ❌ heavy mixing and decryption: 100k voters ≈ 3.2 hours | ✅ |
+| VoteAgain 🔴 *broken* | 🟡 voters see their encrypted ballot, not their vote | ❌ relies on revoting against coercion | ❌ requires trust in the voting authorities | 🟡 designed to scale; not used in a real election | ✅ |
+| Swiss Post | 🟡 voters see return codes, not their vote | ❌ has no mechanism to protect votes cast at home from coercion | 🟡 only authorised auditors can verify ballot eligibility | 🟡 the law caps electronic voting at 30% of a canton's and 10% of the national electorate | 🟡 audit data is not public, only authorised auditors receive it |
+| Helios | 🟡 voters check a tracking code of their encrypted ballot, not their vote | ❌ voters can produce a receipt that proves their vote | ❌ the server can add forged ballots undetected | ❌ depends on one central server; its designers do not recommend it for public elections | ✅ |
+| Belenios | 🟡 voters check a tracking code of their encrypted ballot, not their vote | ❌ voters can produce a receipt that proves their vote | 🟡 the server and the credential authority together can add forged ballots | 🟡 credentials are distributed to voters by email; not used in national elections | ✅ |
+| Civitas (JCJ) | 🟡 voters see their encrypted ballot, not their vote | ✅ | 🟡 assumes the registration tellers do not collude | ❌ every vote is compared with every other; cost grows quadratically with voters | ✅ |
+| Hyperion | ✅ | 🟡 needs a private notification channel to each voter; protects only against a limited coercer | 🟡 assumes an honest registration authority | ❌ heavy mixing and decryption: 100k voters ≈ 3.2 hours | ✅ |
 
 ✅ provides · 🟡 partially · ❌ does not
 
