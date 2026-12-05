@@ -2,6 +2,14 @@
 
 **Verified Election via Resilient Immutable System**
 
+## 1:1-scale election simulation completed · 4–5 December 2026
+
+All valid domestic votes of the second round of Turkey's 2023 presidential election, **51,418,556 votes**, were cast and counted on VERIS in 92 regions over a 9-hour election day.
+
+| **51,418,556** | **92 / 92** | **1.7 s** | **1.9 min** |
+|:-:|:-:|:-:|:-:|
+| every vote counted; the result matches the official final results exactly | regions passed the audit, recounted from the public chain | 95% of votes were recorded on the chain within this time | after polls closed, the national result was ready |
+
 Elections are a cornerstone of democratic societies worldwide and confidence in their outcomes is critical to the healthy functioning of democracy. Despite this, suspicions and allegations of manipulation regarding election results are increasing in many countries while centralized election systems used globally lack the tools to definitively refute these allegations. In widely used traditional systems, votes cannot be independently audited, voters cannot verify that their vote has been counted correctly, and the rules governing the process may be changed by centralized authorities during the course of an election. In addition, slow vote-counting processes and high operational costs observed in elections around the world continue to represent structural challenges on a global scale.
 
 VERIS is a blockchain protocol being developed to offer an innovative and viable solution to these common global problems. Through the distributed and immutable nature of blockchain technology, the VERIS Project aims to ensure that election rules cannot be altered by any authority once the electoral process has begun; that votes can be independently audited and counted by anyone; that every voter can verify that their vote has been correctly recorded and counted; and that election costs arising from high labor requirements can be reduced, enabling elections to be conducted in a more sustainable manner. The project also aims to demonstrate the protocol's scalability through a 1:1-scale election simulation.
@@ -19,7 +27,7 @@ Much of the work on electronic voting aims either to let voters vote from home o
 | **3 · Identity and vote never meet** | Who voted and how they voted are never brought together in any record or by any institution. |
 | **4 · Anyone can audit the count** | Any observer can recount the national result from the votes on the public chain; a forged count or even a single altered vote is detected. |
 | **5 · No forged or double votes** | Unauthorised or repeated votes are rejected. Even if the nodes operating the system collude, independent auditing detects it. |
-| **6 · Designed for national scale** | The system scales to handle a national election load; a 1:1-scale national election simulation is in preparation. |
+| **6 · Designed for national scale** | The system scales to handle a national election load, as shown by a 1:1-scale simulation with 51.4 million votes. |
 
 > **No other published system provides all three of these properties at the same time:**
 > voters verify their vote · resists coercion · national scale.
@@ -75,11 +83,11 @@ VoteAgain (USENIX Security 2020) is a revoting-based system presented as scalabl
 
 ## Processing Capacity
 
-In a cloud test on 1 December 2026, VERIS processed about **5,900 votes per second** steadily for 12 minutes. This is about 2.9 times the estimated load in the busiest hour of Turkey's 2023 general election.
+In the full-scale simulation, VERIS processed votes as fast as they arrived throughout the election day: the processing rate followed the rate expected from the 2023 election hour by hour. In a separate capacity test on 1 December 2026, the system processed about **5,900 votes per second** steadily for 12 minutes, about 2.9 times the estimated load in the busiest hour of Turkey's 2023 general election.
 
-<img src="https://raw.githubusercontent.com/verisproject/.github/main/profile/capacity.svg" alt="Votes processed per second over a 12-minute test: steady at about 5,900, against an estimated 2,060 in the busiest hour of the 2023 general election." width="640">
+<img src="https://raw.githubusercontent.com/verisproject/.github/main/profile/capacity.svg" alt="Votes processed per second over the 9-hour election day of the full-scale simulation, following the rate expected from the 2023 election." width="640">
 
-<sub>Votes processed per second, in 20-second intervals. Results of the full-scale simulation will be published separately.</sub>
+<sub>Votes processed per second in the full-scale simulation, 5-minute averages. The expected curve spreads each of the 92 regions' votes over an assumed hourly turnout (hourly turnout is not published officially). The dip in the first 25 minutes came from a memory fault in the test tool that sends the votes; once it was fixed, the backlog was processed.</sub>
 
 ## Frequently Asked Questions
 
@@ -137,9 +145,9 @@ Yes. Voters do not need to know any cryptography; verification shows them the pa
 
 </details>
 
-<details><summary>When will the 1:1-scale simulation run, and will the results be public?</summary>
+<details><summary>Has the 1:1-scale simulation been run, and are the results public?</summary>
 
-The simulation is planned to be completed before 4 January 2027. The results and conditions will be published openly.
+Yes. The simulation was completed on 4–5 December 2026; the results are summarised at the top of this page. The detailed report, measurements and logs will be published with the technical specification.
 
 </details>
 
