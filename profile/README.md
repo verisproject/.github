@@ -115,6 +115,16 @@ Not yet. The protocol's security properties have been formally verified (see abo
 
 </details>
 
+<details><summary>Do quantum computers or the December 2026 encryption warning affect VERIS?</summary>
+
+Not today. It has long been known that quantum computers will eventually weaken widely used public-key cryptography. The statement by US agencies in December 2026 indicates that this transition may need to come sooner; it does not show that the algorithms in use have been broken, and the agencies state that there is no immediate or widespread threat. In VERIS:
+
+- **Keys are generated anew for each election.** Changing the result would require breaking them during election day itself; breaking them afterwards does not affect the result.
+- **The core layer that keeps a vote from being linked to its voter** does not rely on a key that could be broken later; it cannot be undone afterwards, even with quantum computers. The key agreement in the network layer will move to a hybrid post-quantum scheme so that recorded traffic cannot be decrypted later.
+- **Algorithms can be replaced.** The move to post-quantum standards is on the roadmap.
+
+</details>
+
 <details><summary>Where do voters cast their votes?</summary>
 
 There is no voting from home or from personal devices. Voters vote at the polling station as they do today; the only difference is that a voting module replaces the paper ballot. The moment of voting stays under existing polling-station safeguards.
