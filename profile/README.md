@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/verisproject/.github/main/profile/veris-2yil.svg" alt="VERIS turns 2 · 22.12.2024 – 22.12.2026" width="720"></p>
+
 # VERIS
 
 **Verified Election via Resilient Immutable System**
