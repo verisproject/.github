@@ -1,7 +1,5 @@
 # VERIS
 
-> 🎆 Happy New Year 2027 from the VERIS Project!
-
 **Verified Election via Resilient Immutable System**
 
 ## 1:1-scale election simulation completed · 4–5 December 2026
